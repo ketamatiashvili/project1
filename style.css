@@ -191,5 +191,8 @@ header {
     color: white;
 }
 
-
-
+@media ( width < 950px) {
+    header {
+        display: none;
+    }
+}
